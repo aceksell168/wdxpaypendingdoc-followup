@@ -546,11 +546,12 @@
 
     let out = '';
     out += `<span class="label">Situs</span> : <span class="situs">${escapeHtml(situs)}</span>\n`;
-    out += `<span class="label">Perihal</span> : <span class="perihal">WD XPAY Pending</span>\n\n`;
+    out += `<span class="label">Perihal</span> : <span class="perihal">Transaksi WD XPAY Pending</span>\n\n`;
 
     results.forEach((r, i) => {
       out += `<span class="label">User id</span> : <span class="value">${escapeHtml(r.user)}</span>\n`;
       out += `<span class="label">Order id</span> : <span class="value">${escapeHtml(r.orderId)}</span>\n`;
+      out += `<span class="label">No. Vendor</span> : <span class="value">${escapeHtml(r.orderId)}</span>\n`;
       out += `<span class="label">Nominal</span> : <span class="nominal">Rp. ${formatNominal(r.nominal)}</span>\n`;
       if (i < results.length - 1) out += '\n';
     });
@@ -558,7 +559,7 @@
     // Lampiran / Link SS yang diinput pengguna
     const linkSS = document.getElementById('linkSS1').value.trim();
     const safeLinkSS = escapeHtml(linkSS || '(link SS belum diisi)');
-    out += `\\n<span class="label">Lampiran / Link SS</span> : <span class="link">${safeLinkSS}</span>\\n`;
+    out += `\<span class="label">Lampiran </span> : <span class="link">${safeLinkSS}</span>\\n`;
 
     outputEl.innerHTML = out;
   }
