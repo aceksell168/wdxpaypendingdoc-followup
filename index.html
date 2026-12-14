@@ -559,7 +559,7 @@
     // Lampiran / Link SS yang diinput pengguna
     const linkSS = document.getElementById('linkSS1').value.trim();
     const safeLinkSS = escapeHtml(linkSS || '(link SS belum diisi)');
-    out += `\<span class="label">Lampiran </span> : <span class="link">${safeLinkSS}</span>\\n`;
+    out += `\<span class="label">Lampiran </span> : <span class="link">${safeLinkSS}</span>\`;
 
     outputEl.innerHTML = out;
   }
